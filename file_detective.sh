@@ -32,4 +32,11 @@ else
     echo "No empty files found."
 fi
 
-
+echo
+echo "Scanning for empty directories..."
+EMPTY_DIR=$(find "$TARGET" -type d -empty)
+if [ -n "$EMPTY_DIR" ]; then
+    echo "$EMPTY_DIR"
+else
+    echo "No empty directories found."
+fi
