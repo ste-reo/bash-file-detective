@@ -1,0 +1,22 @@
+#!/bin/bash
+
+set -euo pipefail
+
+echo "================================"
+echo "       FILE DETECTIVE"
+echo "================================"
+
+TARGET="${1:-}"
+
+if [ -z "$TARGET" ]; then
+    echo "Usage: ./file_detective.sh <directory>"
+    exit 1
+fi
+
+if [ ! -d "$TARGET" ]; then
+    echo "Error: Directory does not exist."
+    exit 1
+fi
+
+echo "Investigating: $TARGET"
+echo "Directory found!"

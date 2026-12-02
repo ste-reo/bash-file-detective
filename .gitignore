@@ -1,0 +1,8 @@
+# Generated reports
+reports/*
+
+# Runtime logs
+logs/*
+
+# Temporary test files
+test_directory/*
