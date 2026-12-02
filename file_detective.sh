@@ -20,3 +20,16 @@ fi
 
 echo "Investigating: $TARGET"
 echo "Directory found!"
+
+echo
+echo "Scanning for empty files..."
+
+EMPTY_FILES=$(find "$TARGET" -type f -empty)
+
+if [ -n "$EMPTY_FILES" ]; then
+    echo "$EMPTY_FILES"
+else
+    echo "No empty files found."
+fi
+
+
