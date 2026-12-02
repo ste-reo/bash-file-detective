@@ -34,9 +34,9 @@ fi
 
 echo
 echo "Scanning for empty directories..."
-EMPTY_DIR=$(find "$TARGET" -type d -empty)
-if [ -n "$EMPTY_DIR" ]; then
-    echo "$EMPTY_DIR"
+EMPTY_DIRS=$(find "$TARGET" -type d -empty)
+if [ -n "$EMPTY_DIRS" ]; then
+    echo "$EMPTY_DIRS"
 else
     echo "No empty directories found."
 fi
